@@ -1,0 +1,15 @@
+# Credentials and Environment
+.env
+
+# Dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/var/opt/mssql/log/
+
+# OS Files
+.DS_Store
+Thumbs.db
